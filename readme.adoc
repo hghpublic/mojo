@@ -1,0 +1,9 @@
+= mojo
+
+https://www.modular.com/mojo
+
+https://github.com/modular/modular
+
+== Quickstart
+
+https://docs.modular.com/max/get-started
